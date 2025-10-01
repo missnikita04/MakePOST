@@ -22,10 +22,32 @@
         Logout
       </a>
     </div>
-        <h1 class="text-2xl font-bold text-gray-800 mb-6 text-center"><span class="font-bold">Hello</span> <%= user.name%></h1>
+    <div >
+<div class="flex items-center justify-between mb-6">
+    <!-- Profile Image Upload -->
+  <div class="flex flex-row items-center">
+    <!-- Profile Image -->
+     <div class="pt-5">
+    <img src="/images/uploads/<%= user.profilepic%>" 
+         alt="Profile"
+         class="w-16 h-16 rounded-full object-cover border-2 border-blue-500 shadow">
+  <small class="text-black-400">
+    <a href="/profile/upload">Upload Profile</a>
+  </small>
+
+     </div>
+
+
+  <!-- Hello User -->
+  <h1 class="text-2xl font-bold text-gray-800 p-2">
+    Hello <span class="font-bold"><%= user.name %></span>
+  </h1>
+
+</div>
+</div>
+        </div>
         <h5>You can create a new  post</h5>
-        <form action=" /post" method="post">
-                <!-- <label class="block text-gray-700 font-medium mb-1">write your post</label> -->
+        <form action=" /post" method="post" >
       <div>
         <label for="content" class="block text-sm font-medium text-gray-700">Content</label>
         <textarea name="content" id="content" rows="5"

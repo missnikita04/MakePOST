@@ -9,6 +9,12 @@ const userSchema=mongoose.Schema({
     age:Number,
     email:String,
     password:String,
+    profilepic:{
+        type:String,
+        default:'default.jpg',
+
+    },
+
     posts:[{   //arr of id
         type:mongoose.Schema.Types.ObjectId,
         ref:"post"
